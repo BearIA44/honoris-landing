@@ -35,10 +35,10 @@ export default function Header() {
         <a
           href="#top"
           onClick={goToTop}
-          aria-label="Honoris — accueil"
+          aria-label="Chronolex — accueil"
           className="font-serif font-bold text-[28px] leading-none text-ink"
         >
-          Honoris
+          Chronolex
         </a>
 
         <nav className="flex items-center gap-3">

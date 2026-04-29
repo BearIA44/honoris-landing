@@ -53,7 +53,7 @@ export default function SignupSection() {
       toast.success('Merci ! Vous êtes sur la liste.');
       reset();
     } catch (err) {
-      console.error('[Honoris signup] error', err);
+      console.error('[Chronolex signup] error', err);
       toast.error("Inscription impossible. Réessayez dans un instant.");
     }
   };
@@ -68,7 +68,7 @@ export default function SignupSection() {
             <>
               Soyez parmi les{' '}
               <span className="italic text-accent">100 premiers avocats</span> à utiliser
-              Honoris.
+              Chronolex.
             </>
           }
           subtitle="Inscription gratuite. Beta privée à venir. 6 mois offerts pour les premiers inscrits."

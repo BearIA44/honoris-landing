@@ -25,7 +25,7 @@ export default function Confidentiality() {
               <span className="italic text-accent-light">n'est pas négociable.</span>
             </>
           }
-          subtitle="Honoris est conçu en collaboration avec des avocats. Vos données sont chiffrées de bout en bout, hébergées en France, et restent votre propriété exclusive. Aucune donnée client n'est partagée, ni utilisée pour entraîner notre IA."
+          subtitle="Chronolex est conçu en collaboration avec des avocats. Vos données sont chiffrées de bout en bout, hébergées en France, et restent votre propriété exclusive. Aucune donnée client n'est partagée, ni utilisée pour entraîner notre IA."
         />
 
         <div className="mt-14 flex flex-wrap gap-4">

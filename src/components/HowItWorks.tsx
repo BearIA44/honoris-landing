@@ -3,7 +3,7 @@ import { FadeIn, SectionHeading } from './Section';
 const steps = [
   {
     n: '01',
-    title: 'Honoris observe votre travail',
+    title: 'Chronolex observe votre travail',
     desc: "Notre IA s'intègre discrètement à vos outils du quotidien (mails, dossiers, agenda) et identifie automatiquement le temps que vous consacrez à chaque client. Aucune surveillance, juste de la précision.",
   },
   {
@@ -24,7 +24,7 @@ export default function HowItWorks() {
       <div className="container-x">
         <SectionHeading
           eyebrow="— COMMENT ÇA MARCHE"
-          title="Comment Honoris transforme votre quotidien"
+          title="Comment Chronolex transforme votre quotidien"
           subtitle="Trois étapes. Aucune saisie manuelle. Vos heures facturables se comptabilisent toutes seules pendant que vous travaillez."
         />
 

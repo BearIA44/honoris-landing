@@ -18,7 +18,7 @@ export default function Footer() {
               href="#top"
               className="font-serif font-bold text-[32px] leading-none text-white inline-block"
             >
-              Honoris
+              Chronolex
             </a>
             <p className="mt-4 text-white/70 leading-relaxed max-w-xs">
               Le copilote IA des avocats français.
@@ -47,7 +47,7 @@ export default function Footer() {
             <div className="mt-5 flex gap-3">
               <a
                 href="#"
-                aria-label="LinkedIn Honoris"
+                aria-label="LinkedIn Chronolex"
                 className="inline-flex items-center justify-center w-10 h-10 border border-white/20 rounded-sm text-white/80 hover:text-accent hover:border-accent transition-colors duration-200"
               >
                 <Linkedin className="w-5 h-5" strokeWidth={1.5} />
@@ -58,7 +58,7 @@ export default function Footer() {
 
         <div className="mt-16 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
           <p className="text-sm text-white/60">
-            © 2026 Honoris. Tous droits réservés. Made in France 🇫🇷
+            © 2026 Chronolex. Tous droits réservés. Made in France 🇫🇷
           </p>
         </div>
       </div>

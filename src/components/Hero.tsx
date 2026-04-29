@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-8 text-lg text-muted max-w-2xl leading-relaxed">
-              Honoris est le copilote IA des avocats : il capture automatiquement le temps
+              Chronolex est le copilote IA des avocats : il capture automatiquement le temps
               que vous passez sur chaque dossier, et l'intègre directement dans votre
               suivi. Fini les minutes oubliées, fini les fins de mois à reconstruire vos
               heures.

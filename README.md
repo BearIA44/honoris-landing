@@ -1,6 +1,6 @@
-# Honoris — Landing page
+# Chronolex — Landing page
 
-Landing page premium pour **Honoris**, le copilote IA des avocats français.
+Landing page premium pour **Chronolex**, le copilote IA des avocats français.
 Beta privée — capture d'inscriptions email vers Brevo.
 
 ## Stack
@@ -33,9 +33,9 @@ npx vercel dev
 ### A — Côté Brevo (5 min)
 
 1. Crée un compte sur https://www.brevo.com (free tier OK).
-2. Va dans **Contacts → Listes → Créer une liste**, nomme-la par ex. `Beta Honoris`. Note l'**ID** affiché dans la colonne ID (ex. `2`).
+2. Va dans **Contacts → Listes → Créer une liste**, nomme-la par ex. `Beta Chronolex`. Note l'**ID** affiché dans la colonne ID (ex. `2`).
 3. Va dans **Settings → API keys** : crée une clé v3, copie-la (`xkeysib-…`).
-4. *(Optionnel mais recommandé)* **Automations → Créer un workflow** avec déclencheur "Contact ajouté à la liste *Beta Honoris*" → action "Envoyer un email" (template de bienvenue à ton image). Tu n'as pas à toucher au code, Brevo enverra automatiquement.
+4. *(Optionnel mais recommandé)* **Automations → Créer un workflow** avec déclencheur "Contact ajouté à la liste *Beta Chronolex*" → action "Envoyer un email" (template de bienvenue à ton image). Tu n'as pas à toucher au code, Brevo enverra automatiquement.
 
 ### B — Côté Vercel (5 min)
 
@@ -45,13 +45,13 @@ npx vercel dev
    - `BREVO_API_KEY` = la clé `xkeysib-…`
    - `BREVO_LIST_ID` = l'ID numérique de la liste (ex. `2`)
 4. **Deploy**. Le site est live en ~30 s sur `<projet>.vercel.app`.
-5. **Settings → Domains** → ajoute `honoris.fr`. Vercel te donne soit un CNAME, soit deux records A à pointer chez ton registrar (OVH, Gandi, etc.). HTTPS est automatique.
+5. **Settings → Domains** → ajoute `chronolex.fr`. Vercel te donne soit un CNAME, soit deux records A à pointer chez ton registrar (Hostinger, OVH, Gandi, etc.). HTTPS est automatique.
 
 ### C — Vérifier que ça marche
 
 1. Ouvre le site déployé, scroll jusqu'au formulaire beta.
 2. Saisis un email réel + sélectionne un segment, valide.
-3. Vérifie côté Brevo : **Contacts → Beta Honoris** → ton email doit apparaître avec l'attribut `PROFILE` rempli.
+3. Vérifie côté Brevo : **Contacts → Beta Chronolex** → ton email doit apparaître avec l'attribut `PROFILE` rempli.
 4. Si tu as activé l'automation : tu reçois le mail de bienvenue.
 
 ## Mises à jour suivantes
@@ -64,7 +64,7 @@ npx vercel dev
 Quand tu veux annoncer quelque chose (lancement beta, nouvelle feature, milestone) :
 
 1. **Brevo → Campagnes → Nouvelle campagne email**
-2. Choisis la liste `Beta Honoris`
+2. Choisis la liste `Beta Chronolex`
 3. Rédige, schedule, envoie
 
 Aucun code à toucher.

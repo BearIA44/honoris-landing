@@ -85,7 +85,7 @@ export default function Benefits() {
       <div className="container-x">
         <SectionHeading
           eyebrow="— LES BÉNÉFICES"
-          title="Ce que Honoris vous fait gagner"
+          title="Ce que Chronolex vous fait gagner"
         />
 
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-16 lg:gap-x-20 lg:gap-y-20">
